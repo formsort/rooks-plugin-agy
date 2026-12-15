@@ -9,7 +9,12 @@ Use the connected Rooks MCP server's tools to work with Rooks forms. If the
 tools are unavailable, explain the limitation rather than guessing or claiming
 success.
 
-Check that the host can perform the workflow before changing data.
+`commit_form` saves a draft. `publish_form` makes the form public at its live
+URL, where respondents can submit answers. Keep changes in the draft and let
+the user check them in the preview. Call `publish_form` only after the user
+asks to publish that form. If they did not ask, ask them and wait for the
+answer.
+
 The MCP connection and shell transfers have separate network permissions.
 For a blocked transfer, request the host's approval for that command and its
 returned transfer hosts. Prefer this narrow exception to Full access or

@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "rooks",
   "displayName": "Rooks",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Build online forms, surveys, and intake forms on Rooks by describing them. Create, edit, preview, and publish forms that Rooks hosts.",
   "logo": "assets/icon.png",
   "suggestedPrompts": [
